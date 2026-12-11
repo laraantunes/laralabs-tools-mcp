@@ -1,6 +1,6 @@
 # Laralabs Tools MCP
 
-Plugin e conector **MCP remoto (Streamable HTTP + OAuth 2.1)** para gerenciar seus dados no **Lizta**, **Notya**, **Central**, **Boxes**, **Thoth**, **Desks** e **Crayon** usando sua conta **Laralabs Tools Identity**.
+Plugin e conector **MCP remoto (Streamable HTTP + OAuth 2.1)** para gerenciar toda a suíte **Laralabs Tools** — **Lizta**, **Notya**, **Central**, **Boxes**, **Thoth**, **Desks**, **Crayon** e **Iris** (com E2EE 100% preservada) — usando sua conta **Laralabs Tools Identity**.
 
 - **URL do servidor MCP:** `https://identity.laralabs.dev/mcp`
 - **Página oficial:** `https://home.laralabstools.app.br/mcp/`
@@ -46,7 +46,7 @@ Adicione como servidor MCP remoto (**Streamable HTTP**) apontando para:
 
 ---
 
-## Ferramentas disponíveis (70 tools)
+## Ferramentas disponíveis (79 tools)
 
 ### Lizta (14 tools)
 
@@ -90,6 +90,11 @@ Adicione como servidor MCP remoto (**Streamable HTTP**) apontando para:
 - `crayon_list_groups`, `crayon_create_group`, `crayon_update_group`
 - `crayon_list_drawings`, `crayon_get_drawing`, `crayon_create_drawing`, `crayon_update_drawing`
 - `crayon_add_elements`, `crayon_update_elements`
+
+### Iris (9 tools · E2EE preservada)
+
+- `iris_unread_summary`, `iris_list_conversations`, `iris_get_group`, `iris_list_contacts`, `iris_get_status`
+- `iris_set_dnd`, `iris_mute_conversation`, `iris_update_conversation`, `iris_send_to_my_space`
 
 ---
 

@@ -1,9 +1,9 @@
 {
   "name": "laralabs-tools",
   "displayName": "Laralabs Tools MCP",
-  "version": "1.2.0",
+  "version": "1.3.0",
   "logo": "assets/logo.png",
-  "description": "Gerencie Lizta (listas e tarefas), Notya (notas em Markdown), Central (links e páginas), Boxes (tabelas), Thoth (bibliotecas, livros e coleções), Desks (espaços e páginas) e Crayon (quadros brancos e diagramas) via MCP remoto com OAuth 2.1.",
+  "description": "Gerencie toda a suíte Laralabs Tools — Lizta, Notya, Central, Boxes, Thoth, Desks, Crayon e Iris (respeitando 100% da E2EE) — via MCP remoto com OAuth 2.1.",
   "homepage": "https://home.laralabstools.app.br/mcp/",
   "repository": "https://github.com/laraantunes/laralabs-tools-mcp",
   "suggestedPrompts": [
@@ -14,6 +14,7 @@
     "Adicione uma nova linha na minha tabela de gastos no Boxes",
     "Atualize o progresso de leitura do meu livro atual para 65% no Thoth",
     "Crie uma página de resumo do projeto no meu espaço do Desks",
-    "Crie um quadro no Crayon com um fluxograma simples de onboarding"
+    "Crie um quadro no Crayon com um fluxograma simples de onboarding",
+    "Tenho mensagens não lidas no Iris? Ative o Não Perturbe por 1 hora"
   ]
 }

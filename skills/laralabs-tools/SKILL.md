@@ -1,11 +1,11 @@
 ---
 name: laralabs-tools
-description: Boas práticas para gerenciar Lizta, Notya, Central, Boxes, Thoth, Desks e Crayon através do servidor MCP remoto do Laralabs Tools.
+description: Boas práticas para gerenciar toda a suíte Laralabs Tools (Lizta, Notya, Central, Boxes, Thoth, Desks, Crayon e Iris) através do servidor MCP remoto.
 ---
 
 # Laralabs Tools MCP
 
-Use as ferramentas do servidor MCP `laralabs-tools` para ler e gerenciar dados do usuário no **Lizta**, **Notya**, **Central**, **Boxes**, **Thoth**, **Desks** e **Crayon**.
+Use as ferramentas do servidor MCP `laralabs-tools` para ler e gerenciar dados do usuário no **Lizta**, **Notya**, **Central**, **Boxes**, **Thoth**, **Desks**, **Crayon** e **Iris**.
 
 ## Boas práticas gerais
 - **Sempre descubra IDs/UUIDs antes de criar ou editar:** liste os recursos (`*_list_*`) primeiro quando o usuário mencionar um item pelo nome.
@@ -43,3 +43,8 @@ Use as ferramentas do servidor MCP `laralabs-tools` para ler e gerenciar dados d
 ## Crayon
 - **Quadros e elementos:** use `crayon_get_drawing` para ler os elementos existentes (formas, post-its, textos, setas). Por padrão, traços livres (`draw`) vêm resumidos para economizar contexto.
 - **Edições incrementais:** use `crayon_add_elements` para acrescentar novos elementos sem apagar os existentes e `crayon_update_elements` para alterar elementos específicos pelo `id`.
+
+## Iris (Criptografia Ponta a Ponta preservada)
+- **Apenas metadados:** `iris_unread_summary`, `iris_list_conversations`, `iris_get_group` e `iris_list_contacts` retornam apenas metadados (nunca o texto das mensagens, pois o Iris usa E2EE no cliente). Nunca invente ou assuma conteúdo de mensagens.
+- **Foco e organização:** use `iris_set_dnd` (`1h`, `8h`, `tomorrow`, `off`), `iris_mute_conversation` (`8h`, `1w`, `always`, `off`) e `iris_update_conversation` (`is_pinned`, `is_archived`; o Meu Espaço não pode ser arquivado).
+- **Meu Espaço (write-only):** `iris_send_to_my_space` cifra o texto com a chave pública do próprio usuário e envia apenas para o Meu Espaço (nunca para terceiros). Depois de enviado, não pode ser lido de volta via MCP — para notas que a IA precise reler depois, prefira o **Notya**.
