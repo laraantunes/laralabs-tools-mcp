@@ -1,0 +1,7 @@
+{
+  "mcpServers": {
+    "laralabs-tools": {
+      "url": "https://identity.laralabs.dev/mcp"
+    }
+  }
+}
