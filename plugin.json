@@ -1,7 +1,7 @@
 {
   "name": "laralabs-tools",
-  "displayName": "Laralabs Tools MCP",
-  "version": "1.0.0",
+  "displayName": "Laralabs Tools",
+  "version": "1.0.1",
   "logo": "assets/logo.png",
   "description": "Gerencie grupos, listas, tarefas, subtarefas e comentários no Lizta, além de cadernos e notas em Markdown no Notya via MCP remoto com OAuth 2.1.",
   "homepage": "https://identity.laralabs.dev",
