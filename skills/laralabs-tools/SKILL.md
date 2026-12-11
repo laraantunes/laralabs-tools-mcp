@@ -18,10 +18,12 @@ Use as ferramentas do servidor MCP `laralabs-tools` para ler e gerenciar dados d
   - Assistir (`watch`) e Avaliações (`reviews`): use `link_url` e `stars` (1 a 5).
   - Eventos (`events`): use `due_date`, `start_time`, `end_time` e `location`.
 - **Concluir/desmarcar:** prefira `lizta_toggle_task` e `lizta_toggle_checklist_item`.
+- **Duplicar lista:** `lizta_duplicate_list` cria uma cópia do usuário com os itens não arquivados, todos desmarcados (tags, subtarefas e capas vêm junto; compartilhamento, histórico, datas, estrelas e Gostei/Não gostei não). Use para reaproveitar uma lista como modelo em vez de recriar item por item.
 
 ## Notya
 - **Adicionar sem sobrescrever:** para acrescentar informações a uma nota existente, use `notya_update_note` com `append_content` em vez de sobrescrever `content`.
 - **Editar conteúdo completo:** antes de enviar `content` em `notya_update_note`, leia a nota com `notya_get_note` para não perder nada.
+- **Duplicar nota:** `notya_duplicate_note` (só notas próprias) cria "Título (Cópia)" no mesmo caderno, com a página pública desligada. Para usar uma nota como modelo, duplique e depois edite a cópia com `notya_update_note`.
 
 ## Central
 - **Categorias automáticas:** `central_create_link` e `central_update_link` aceitam arrays de nomes em `categories` e `subcategories` e criam automaticamente os que não existirem.
@@ -31,10 +33,12 @@ Use as ferramentas do servidor MCP `laralabs-tools` para ler e gerenciar dados d
 ## Boxes
 - **Evite reescrever a tabela inteira:** para acrescentar registros, prefira `boxes_append_rows`; para alterar células específicas, use `boxes_update_cells` (índices `row` e `col` começam em `0`).
 - **Substituição completa:** antes de enviar `rows` em `boxes_update_table`, leia a tabela com `boxes_get_table` para não perder dados (o Boxes salva uma versão no histórico antes de sobrescrever).
+- **Duplicar tabela:** `boxes_duplicate_table` (só tabelas próprias) cria "Cópia de Nome" no mesmo grupo, com todos os dados. Útil para começar um novo período (ex.: gastos do mês) a partir de uma tabela existente.
 
 ## Thoth
 - **Livros:** use `thoth_list_books` (com ou sem `library_id`) para buscar em todas as bibliotecas do usuário; use `thoth_update_book_reading` para atualizar `is_read` ou `progress_percent` (0% a 100%; 100% marca como lido automaticamente).
 - **Coleções (Showcases):** liste primeiro com `thoth_list_showcases` para ver IDs e `available_types`. Use `thoth_add_showcase_item` e `thoth_update_showcase_item` para gerenciar itens (`owned`, `wishlist`, `for_trade`, `sold`).
+- **Duplicar coleção:** `thoth_duplicate_showcase` cria "Nome (cópia)" do usuário, com tipo, campos próprios e todos os itens com fotos (sem compartilhamento nem link público). Útil para montar um deck novo a partir de outro.
 
 ## Desks
 - **Espaços e páginas:** descubra `space_uuid` com `desks_list_spaces` e `page_uuid` com `desks_list_pages`. Use `desks_get_page` para inspecionar os blocos existentes antes de editar.

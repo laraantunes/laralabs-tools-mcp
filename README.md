@@ -46,19 +46,19 @@ Adicione como servidor MCP remoto (**Streamable HTTP**) apontando para:
 
 ---
 
-## Ferramentas disponíveis (79 tools)
+## Ferramentas disponíveis (83 tools)
 
-### Lizta (14 tools)
+### Lizta (15 tools)
 
 - `lizta_list_groups`, `lizta_create_group`, `lizta_update_group`
-- `lizta_list_lists`, `lizta_create_list`, `lizta_update_list`
+- `lizta_list_lists`, `lizta_create_list`, `lizta_update_list`, `lizta_duplicate_list`
 - `lizta_list_tasks`, `lizta_get_task`, `lizta_create_task`, `lizta_update_task`, `lizta_toggle_task`
 - `lizta_add_checklist_item`, `lizta_toggle_checklist_item`, `lizta_add_comment`
 
-### Notya (7 tools)
+### Notya (8 tools)
 
 - `notya_list_notebooks`, `notya_create_notebook`, `notya_update_notebook`
-- `notya_list_notes`, `notya_get_note`, `notya_create_note`, `notya_update_note`
+- `notya_list_notes`, `notya_get_note`, `notya_create_note`, `notya_update_note`, `notya_duplicate_note`
 
 ### Central (9 tools)
 
@@ -66,17 +66,17 @@ Adicione como servidor MCP remoto (**Streamable HTTP**) apontando para:
 - `central_list_links`, `central_create_link`, `central_update_link`
 - `central_list_pages`, `central_create_page`, `central_update_page`
 
-### Boxes (9 tools)
+### Boxes (10 tools)
 
 - `boxes_list_groups`, `boxes_create_group`, `boxes_update_group`
-- `boxes_list_tables`, `boxes_get_table`, `boxes_create_table`, `boxes_update_table`
+- `boxes_list_tables`, `boxes_get_table`, `boxes_create_table`, `boxes_update_table`, `boxes_duplicate_table`
 - `boxes_append_rows`, `boxes_update_cells`
 
-### Thoth (13 tools)
+### Thoth (14 tools)
 
 - `thoth_list_libraries`, `thoth_create_library`, `thoth_update_library`
 - `thoth_list_books`, `thoth_add_book`, `thoth_update_book`, `thoth_update_book_reading`
-- `thoth_list_showcases`, `thoth_create_showcase`, `thoth_update_showcase`
+- `thoth_list_showcases`, `thoth_create_showcase`, `thoth_update_showcase`, `thoth_duplicate_showcase`
 - `thoth_list_showcase_items`, `thoth_add_showcase_item`, `thoth_update_showcase_item`
 
 ### Desks (9 tools)
