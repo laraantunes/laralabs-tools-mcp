@@ -1,9 +1,9 @@
 {
   "name": "laralabs-tools",
   "displayName": "Laralabs Tools MCP",
-  "version": "1.1.0",
+  "version": "1.2.0",
   "logo": "assets/logo.png",
-  "description": "Gerencie Lizta (listas e tarefas), Notya (notas em Markdown), Central (links e páginas), Boxes (planilhas) e Thoth (bibliotecas, livros e coleções) via MCP remoto com OAuth 2.1.",
+  "description": "Gerencie Lizta (listas e tarefas), Notya (notas em Markdown), Central (links e páginas), Boxes (tabelas), Thoth (bibliotecas, livros e coleções), Desks (espaços e páginas) e Crayon (quadros brancos e diagramas) via MCP remoto com OAuth 2.1.",
   "homepage": "https://invite.laralabstools.app.br/mcp/",
   "repository": "https://github.com/laraantunes/laralabs-tools-mcp",
   "suggestedPrompts": [
@@ -11,7 +11,9 @@
     "Adicione os itens que preciso comprar na minha lista de compras do Lizta",
     "Procure minhas notas no Notya sobre um projeto e adicione um resumo ao final",
     "Salve este link no meu Central na categoria Referências",
-    "Adicione uma nova linha na minha planilha de gastos no Boxes",
-    "Marque o livro que acabei de ler como concluído no Thoth"
+    "Adicione uma nova linha na minha tabela de gastos no Boxes",
+    "Atualize o progresso de leitura do meu livro atual para 65% no Thoth",
+    "Crie uma página de resumo do projeto no meu espaço do Desks",
+    "Crie um quadro no Crayon com um fluxograma simples de onboarding"
   ]
 }

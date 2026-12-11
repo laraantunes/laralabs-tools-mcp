@@ -1,11 +1,11 @@
 ---
 name: laralabs-tools
-description: Boas práticas para gerenciar Lizta, Notya, Central, Boxes e Thoth através do servidor MCP remoto do Laralabs Tools.
+description: Boas práticas para gerenciar Lizta, Notya, Central, Boxes, Thoth, Desks e Crayon através do servidor MCP remoto do Laralabs Tools.
 ---
 
 # Laralabs Tools MCP
 
-Use as ferramentas do servidor MCP `laralabs-tools` para ler e gerenciar dados do usuário no **Lizta**, **Notya**, **Central**, **Boxes** e **Thoth**.
+Use as ferramentas do servidor MCP `laralabs-tools` para ler e gerenciar dados do usuário no **Lizta**, **Notya**, **Central**, **Boxes**, **Thoth**, **Desks** e **Crayon**.
 
 ## Boas práticas gerais
 - **Sempre descubra IDs/UUIDs antes de criar ou editar:** liste os recursos (`*_list_*`) primeiro quando o usuário mencionar um item pelo nome.
@@ -29,9 +29,17 @@ Use as ferramentas do servidor MCP `laralabs-tools` para ler e gerenciar dados d
 - **Páginas públicas:** use `central_create_page` / `central_update_page` com `is_public: true/false` para publicar ou ocultar páginas de links.
 
 ## Boxes
-- **Evite reescrever a planilha inteira:** para acrescentar registros, prefira `boxes_append_rows`; para alterar células específicas, use `boxes_update_cells` (índices `row` e `col` começam em `0`).
+- **Evite reescrever a tabela inteira:** para acrescentar registros, prefira `boxes_append_rows`; para alterar células específicas, use `boxes_update_cells` (índices `row` e `col` começam em `0`).
 - **Substituição completa:** antes de enviar `rows` em `boxes_update_table`, leia a tabela com `boxes_get_table` para não perder dados (o Boxes salva uma versão no histórico antes de sobrescrever).
 
 ## Thoth
-- **Livros:** use `thoth_list_books` (com ou sem `library_id`) para buscar em todas as bibliotecas do usuário; use `thoth_update_book_reading` para atualizar `is_read` ou `progress_percent` (0–100; 100 marca como lido automaticamente).
+- **Livros:** use `thoth_list_books` (com ou sem `library_id`) para buscar em todas as bibliotecas do usuário; use `thoth_update_book_reading` para atualizar `is_read` ou `progress_percent` (0% a 100%; 100% marca como lido automaticamente).
 - **Coleções (Showcases):** liste primeiro com `thoth_list_showcases` para ver IDs e `available_types`. Use `thoth_add_showcase_item` e `thoth_update_showcase_item` para gerenciar itens (`owned`, `wishlist`, `for_trade`, `sold`).
+
+## Desks
+- **Espaços e páginas:** descubra `space_uuid` com `desks_list_spaces` e `page_uuid` com `desks_list_pages`. Use `desks_get_page` para inspecionar os blocos existentes antes de editar.
+- **Adicionar sem sobrescrever:** em `desks_update_block`, prefira `append_html` quando quiser acrescentar conteúdo ao final de um bloco de texto sem apagar o existente.
+
+## Crayon
+- **Quadros e elementos:** use `crayon_get_drawing` para ler os elementos existentes (formas, post-its, textos, setas). Por padrão, traços livres (`draw`) vêm resumidos para economizar contexto.
+- **Edições incrementais:** use `crayon_add_elements` para acrescentar novos elementos sem apagar os existentes e `crayon_update_elements` para alterar elementos específicos pelo `id`.

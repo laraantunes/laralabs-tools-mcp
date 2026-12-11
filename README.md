@@ -1,6 +1,6 @@
 # Laralabs Tools MCP
 
-Plugin e conector **MCP remoto (Streamable HTTP + OAuth 2.1)** para gerenciar seus dados no **Lizta**, **Notya**, **Central**, **Boxes** e **Thoth** usando sua conta **Laralabs Tools Identity**.
+Plugin e conector **MCP remoto (Streamable HTTP + OAuth 2.1)** para gerenciar seus dados no **Lizta**, **Notya**, **Central**, **Boxes**, **Thoth**, **Desks** e **Crayon** usando sua conta **Laralabs Tools Identity**.
 
 - **URL do servidor MCP:** `https://identity.laralabs.dev/mcp`
 - **Página oficial:** `https://invite.laralabstools.app.br/mcp/`
@@ -46,7 +46,7 @@ Adicione como servidor MCP remoto (**Streamable HTTP**) apontando para:
 
 ---
 
-## Ferramentas disponíveis (52 tools)
+## Ferramentas disponíveis (70 tools)
 
 ### Lizta (14 tools)
 
@@ -78,6 +78,18 @@ Adicione como servidor MCP remoto (**Streamable HTTP**) apontando para:
 - `thoth_list_books`, `thoth_add_book`, `thoth_update_book`, `thoth_update_book_reading`
 - `thoth_list_showcases`, `thoth_create_showcase`, `thoth_update_showcase`
 - `thoth_list_showcase_items`, `thoth_add_showcase_item`, `thoth_update_showcase_item`
+
+### Desks (9 tools)
+
+- `desks_list_spaces`, `desks_create_space`, `desks_update_space`
+- `desks_list_pages`, `desks_get_page`, `desks_create_page`, `desks_update_page`
+- `desks_add_block`, `desks_update_block`
+
+### Crayon (9 tools)
+
+- `crayon_list_groups`, `crayon_create_group`, `crayon_update_group`
+- `crayon_list_drawings`, `crayon_get_drawing`, `crayon_create_drawing`, `crayon_update_drawing`
+- `crayon_add_elements`, `crayon_update_elements`
 
 ---
 
