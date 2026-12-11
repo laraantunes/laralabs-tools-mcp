@@ -1,25 +1,37 @@
 ---
 name: laralabs-tools
-description: Boas práticas para gerenciar listas, grupos, tarefas e itens no Lizta e cadernos/notas no Notya através do servidor MCP remoto do Laralabs Tools.
+description: Boas práticas para gerenciar Lizta, Notya, Central, Boxes e Thoth através do servidor MCP remoto do Laralabs Tools.
 ---
 
 # Laralabs Tools MCP
 
-Use as ferramentas do servidor MCP `laralabs-tools` para ler e gerenciar dados do usuário no **Lizta** e no **Notya**.
+Use as ferramentas do servidor MCP `laralabs-tools` para ler e gerenciar dados do usuário no **Lizta**, **Notya**, **Central**, **Boxes** e **Thoth**.
 
-## Boas práticas no Lizta
+## Boas práticas gerais
+- **Sempre descubra IDs/UUIDs antes de criar ou editar:** liste os recursos (`*_list_*`) primeiro quando o usuário mencionar um item pelo nome.
+- **Zero exclusões permanentes:** nenhuma ferramenta apaga dados definitivamente. Use arquivamento (`is_archived: true`) ou mudança de status (ex.: `is_public: false`, `status: sold`) quando aplicável.
 
-- **Sempre descubra os UUIDs antes de criar ou editar:** chame `lizta_list_lists` (ou `lizta_list_groups`) primeiro quando o usuário mencionar uma lista/grupo pelo nome.
+## Lizta
 - **Respeite os tipos de lista:** ao criar listas com `lizta_create_list`, escolha o `type` adequado (`default`, `checklist`, `routine`, `shopping`, `bills`, `watch`, `reviews`, `events`).
 - **Campos específicos por tipo:**
-  - Compras (`shopping`): use `quantity` e `value` quando informados.
+  - Compras (`shopping`): `quantity` é um inteiro ≥ 1 (padrão `1` se omitido); use `value` quando informado.
   - Assistir (`watch`) e Avaliações (`reviews`): use `link_url` e `stars` (1 a 5).
   - Eventos (`events`): use `due_date`, `start_time`, `end_time` e `location`.
 - **Concluir/desmarcar:** prefira `lizta_toggle_task` e `lizta_toggle_checklist_item`.
 
-## Boas práticas no Notya
-
-- **Sempre liste antes de assumir IDs:** use `notya_list_notebooks` e `notya_list_notes` (com `search` ou `notebook_id`) para encontrar cadernos e notas.
+## Notya
 - **Adicionar sem sobrescrever:** para acrescentar informações a uma nota existente, use `notya_update_note` com `append_content` em vez de sobrescrever `content`.
 - **Editar conteúdo completo:** antes de enviar `content` em `notya_update_note`, leia a nota com `notya_get_note` para não perder nada.
-- **Arquivamento:** nenhuma ferramenta exclui itens permanentemente; quando o usuário pedir para remover/arquivar, use `is_archived: true`.
+
+## Central
+- **Categorias automáticas:** `central_create_link` e `central_update_link` aceitam arrays de nomes em `categories` e `subcategories` e criam automaticamente os que não existirem.
+- **Links fixados:** use `pinned: true/false` para fixar ou desfixar um link.
+- **Páginas públicas:** use `central_create_page` / `central_update_page` com `is_public: true/false` para publicar ou ocultar páginas de links.
+
+## Boxes
+- **Evite reescrever a planilha inteira:** para acrescentar registros, prefira `boxes_append_rows`; para alterar células específicas, use `boxes_update_cells` (índices `row` e `col` começam em `0`).
+- **Substituição completa:** antes de enviar `rows` em `boxes_update_table`, leia a tabela com `boxes_get_table` para não perder dados (o Boxes salva uma versão no histórico antes de sobrescrever).
+
+## Thoth
+- **Livros:** use `thoth_list_books` (com ou sem `library_id`) para buscar em todas as bibliotecas do usuário; use `thoth_update_book_reading` para atualizar `is_read` ou `progress_percent` (0–100; 100 marca como lido automaticamente).
+- **Coleções (Showcases):** liste primeiro com `thoth_list_showcases` para ver IDs e `available_types`. Use `thoth_add_showcase_item` e `thoth_update_showcase_item` para gerenciar itens (`owned`, `wishlist`, `for_trade`, `sold`).

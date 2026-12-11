@@ -1,14 +1,17 @@
 {
   "name": "laralabs-tools",
   "displayName": "Laralabs Tools MCP",
-  "version": "1.0.3",
+  "version": "1.1.0",
   "logo": "assets/logo.png",
-  "description": "Gerencie grupos, listas, tarefas, subtarefas e comentários no Lizta, além de cadernos e notas em Markdown no Notya via MCP remoto com OAuth 2.1.",
-  "homepage": "https://identity.laralabs.dev",
+  "description": "Gerencie Lizta (listas e tarefas), Notya (notas em Markdown), Central (links e páginas), Boxes (planilhas) e Thoth (bibliotecas, livros e coleções) via MCP remoto com OAuth 2.1.",
+  "homepage": "https://invite.laralabstools.app.br/mcp/",
   "repository": "https://github.com/laraantunes/laralabs-tools-mcp",
   "suggestedPrompts": [
     "Liste minhas listas ativas no Lizta e mostre o que está pendente hoje",
     "Adicione os itens que preciso comprar na minha lista de compras do Lizta",
-    "Procure minhas notas no Notya sobre um projeto e adicione um resumo ao final"
+    "Procure minhas notas no Notya sobre um projeto e adicione um resumo ao final",
+    "Salve este link no meu Central na categoria Referências",
+    "Adicione uma nova linha na minha planilha de gastos no Boxes",
+    "Marque o livro que acabei de ler como concluído no Thoth"
   ]
 }
