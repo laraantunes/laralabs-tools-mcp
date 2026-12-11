@@ -3,7 +3,7 @@
 Plugin e conector **MCP remoto (Streamable HTTP + OAuth 2.1)** para gerenciar seus dados no **Lizta**, **Notya**, **Central**, **Boxes**, **Thoth**, **Desks** e **Crayon** usando sua conta **Laralabs Tools Identity**.
 
 - **URL do servidor MCP:** `https://identity.laralabs.dev/mcp`
-- **Página oficial:** `https://invite.laralabstools.app.br/mcp/`
+- **Página oficial:** `https://home.laralabstools.app.br/mcp/`
 - **Autenticação:** OAuth 2.1 + PKCE via página de login e consentimento do Laralabs Tools Identity (nenhuma variável `.env` ou chave manual necessária).
 
 ---

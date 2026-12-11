@@ -4,7 +4,7 @@
   "version": "1.2.0",
   "logo": "assets/logo.png",
   "description": "Gerencie Lizta (listas e tarefas), Notya (notas em Markdown), Central (links e páginas), Boxes (tabelas), Thoth (bibliotecas, livros e coleções), Desks (espaços e páginas) e Crayon (quadros brancos e diagramas) via MCP remoto com OAuth 2.1.",
-  "homepage": "https://invite.laralabstools.app.br/mcp/",
+  "homepage": "https://home.laralabstools.app.br/mcp/",
   "repository": "https://github.com/laraantunes/laralabs-tools-mcp",
   "suggestedPrompts": [
     "Liste minhas listas ativas no Lizta e mostre o que está pendente hoje",
