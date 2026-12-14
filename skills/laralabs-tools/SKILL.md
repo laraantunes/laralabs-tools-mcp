@@ -49,6 +49,7 @@ Use as ferramentas do servidor MCP `laralabs-tools` para ler e gerenciar dados d
 ## Crayon
 - **Quadros e elementos:** use `crayon_get_drawing` para ler os elementos existentes (formas, post-its, textos, setas). Por padrão, traços livres (`draw`) vêm resumidos para economizar contexto.
 - **Edições incrementais:** use `crayon_add_elements` para acrescentar novos elementos sem apagar os existentes e `crayon_update_elements` para alterar elementos específicos pelo `id`.
+- **Cartões:** para ligar um quadro a itens da suíte ou a páginas da web, use `{type: "card", app, title, meta, url}` em `crayon_add_elements` (app: `lizta`, `notya`, `boxes`, `desks`, `thoth`, `central`, `crayon` ou `link`). O ícone e a cor vêm do app. Pegue a `url` da ferramenta do app (ex.: a `url` de `lizta_list_lists`), porque só http/https é aceito. Para trocar título, detalhe ou link, use `crayon_update_elements`.
 
 ## Iris (Criptografia Ponta a Ponta preservada)
 - **Apenas metadados:** `iris_unread_summary`, `iris_list_conversations`, `iris_get_group` e `iris_list_contacts` retornam apenas metadados (nunca o texto das mensagens, pois o Iris usa E2EE no cliente). Nunca invente ou assuma conteúdo de mensagens.
