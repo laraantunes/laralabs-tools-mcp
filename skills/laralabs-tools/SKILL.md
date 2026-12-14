@@ -19,6 +19,8 @@ Use as ferramentas do servidor MCP `laralabs-tools` para ler e gerenciar dados d
   - Eventos (`events`): use `due_date`, `start_time`, `end_time` e `location`.
 - **Concluir/desmarcar:** prefira `lizta_toggle_task` e `lizta_toggle_checklist_item`.
 - **Duplicar lista:** `lizta_duplicate_list` cria uma cópia do usuário com os itens não arquivados, todos desmarcados (tags, subtarefas e capas vêm junto; compartilhamento, histórico, datas, estrelas e Gostei/Não gostei não). Use para reaproveitar uma lista como modelo em vez de recriar item por item.
+- **Anexos:** `lizta_get_task` traz `attachments` da tarefa e de cada comentário (nome, tipo, tamanho, URL; arquivos de texto pequenos já vêm com `content`). Para ler um anexo com `readable: true` (texto, Markdown, código, CSV ou imagem PNG/JPEG/GIF/WebP até 4 MB), chame `lizta_get_attachment` com o `uuid`: imagens voltam como imagem. PDF, Word, planilhas e zip não são lidos pelo conector; anexos `type: link` apontam para outro app do Laralabs Tools — use a ferramenta desse app.
+- **Filtros salvos:** quando o usuário citar um filtro pelo nome (ex.: "Melhorias Laralabs"), use `lizta_list_filters` para achar o UUID e `lizta_list_filter_tasks` para os itens, já com descrição e na ordem do filtro — não reconstrua os critérios consultando lista por lista. Para editar um item, use o `id` com `lizta_update_task`/`lizta_toggle_task` (itens de listas que o usuário não abre são só leitura).
 
 ## Notya
 - **Adicionar sem sobrescrever:** para acrescentar informações a uma nota existente, use `notya_update_note` com `append_content` em vez de sobrescrever `content`.
