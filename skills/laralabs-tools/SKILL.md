@@ -44,6 +44,7 @@ Use as ferramentas do servidor MCP `laralabs-tools` para ler e gerenciar dados d
 
 ## Desks
 - **Espaços e páginas:** descubra `space_uuid` com `desks_list_spaces` e `page_uuid` com `desks_list_pages`. Use `desks_get_page` para inspecionar os blocos existentes antes de editar.
+- **Página embed:** para mostrar um item inteiro do Laralabs (nota, tabela, lista, quadro...) ou um site como página própria, sem blocos, use `desks_create_page` com `embed_url` (a `url` que a ferramenta do app devolve, ou a página pública). Prefira isso a uma página comum com um bloco embed. Se a página pública do item for ligada depois, chame `desks_update_page` com o mesmo `embed_url` para atualizar.
 - **Adicionar sem sobrescrever:** em `desks_update_block`, prefira `append_html` quando quiser acrescentar conteúdo ao final de um bloco de texto sem apagar o existente.
 
 ## Crayon
