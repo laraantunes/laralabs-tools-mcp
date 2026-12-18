@@ -46,15 +46,16 @@ Adicione como servidor MCP remoto (**Streamable HTTP**) apontando para:
 
 ---
 
-## Ferramentas disponíveis (86 tools)
+## Ferramentas disponíveis (87 tools)
 
-### Lizta (18 tools)
+### Lizta (19 tools)
 
 - `lizta_list_groups`, `lizta_create_group`, `lizta_update_group`
 - `lizta_list_lists`, `lizta_create_list`, `lizta_update_list`, `lizta_duplicate_list`
 - `lizta_list_tasks`, `lizta_get_task`, `lizta_create_task`, `lizta_update_task`, `lizta_toggle_task`
 - `lizta_add_checklist_item`, `lizta_toggle_checklist_item`, `lizta_add_comment`
 - `lizta_get_attachment` (lê anexos de tarefas e comentários: texto e imagens)
+- `lizta_list_bill_cards` (cartões de crédito de uma lista de contas e a fatura do mês; compras no cartão à vista, parceladas ou mensais via `lizta_create_task`)
 - `lizta_list_filters`, `lizta_list_filter_tasks` (filtros salvos e os itens que cada um mostra)
 
 ### Notya (8 tools)
