@@ -45,6 +45,7 @@ Use as ferramentas do servidor MCP `laralabs-tools` para ler e gerenciar dados d
 ## Desks
 - **Espaços e páginas:** descubra `space_uuid` com `desks_list_spaces` e `page_uuid` com `desks_list_pages`. Use `desks_get_page` para inspecionar os blocos existentes antes de editar.
 - **Página embed:** para mostrar um item inteiro do Laralabs (nota, tabela, lista, quadro...) ou um site como página própria, sem blocos, use `desks_create_page` com `embed_url` (a `url` que a ferramenta do app devolve, ou a página pública). Prefira isso a uma página comum com um bloco embed. Se a página pública do item for ligada depois, chame `desks_update_page` com o mesmo `embed_url` para atualizar.
+- **Ordem na barra lateral:** `desks_list_pages` devolve `position`. Para reordenar, use `desks_update_page` com `before_uuid` (a página fica logo antes dessa outra, que precisa ter a mesma página pai); `before_uuid: null` coloca por último. Ao trocar `parent_uuid` sem `before_uuid`, a página vai para o fim da nova página pai. Sem página de capa escolhida, o espaço abre na primeira página da barra lateral.
 - **Adicionar sem sobrescrever:** em `desks_update_block`, prefira `append_html` quando quiser acrescentar conteúdo ao final de um bloco de texto sem apagar o existente.
 
 ## Crayon
