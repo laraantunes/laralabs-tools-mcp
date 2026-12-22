@@ -46,7 +46,7 @@ Adicione como servidor MCP remoto (**Streamable HTTP**) apontando para:
 
 ---
 
-## Ferramentas disponíveis (96 tools)
+## Ferramentas disponíveis (99 tools)
 
 ### Lizta (21 tools)
 
@@ -100,12 +100,13 @@ Adicione como servidor MCP remoto (**Streamable HTTP**) apontando para:
 - `iris_unread_summary`, `iris_list_conversations`, `iris_get_group`, `iris_list_contacts`, `iris_get_status`
 - `iris_set_dnd`, `iris_mute_conversation`, `iris_update_conversation`, `iris_send_to_my_space`
 
-### Suíte / Identity (7 tools)
+### Suíte / Identity (10 tools)
 
 - `suite_search` (busca global unificada em Central, Lizta, Notya, Boxes, Thoth, Desks e Crayon)
 - `suite_today` (painel consolidado "Hoje" com tarefas/contas, links fixados, leituras, não lidas e recentes)
 - `suite_list_backlinks` (conexões/referências entre apps da suíte)
 - `suite_list_automations`, `suite_create_automation`, `suite_toggle_automation`, `suite_run_automation` (automações agendadas e por evento entre apps)
+- `suite_list_notifications`, `suite_create_reminder`, `suite_mark_notifications_read` (Central de Notificações & Lembretes com encaminhamento opcional por e-mail e Meu Espaço do Iris)
 
 ---
 
