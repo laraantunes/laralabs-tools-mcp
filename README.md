@@ -106,7 +106,7 @@ Adicione como servidor MCP remoto (**Streamable HTTP**) apontando para:
 - `suite_today` (painel consolidado "Hoje" com tarefas/contas, links fixados, leituras, não lidas e recentes)
 - `suite_list_backlinks` (conexões/referências entre apps da suíte)
 - `suite_list_automations`, `suite_create_automation`, `suite_toggle_automation`, `suite_run_automation` (automações agendadas e por evento entre apps)
-- `suite_list_notifications`, `suite_create_reminder`, `suite_mark_notifications_read` (Central de Notificações & Lembretes com encaminhamento opcional por e-mail e Meu Espaço do Iris)
+- `suite_list_notifications`, `suite_create_reminder`, `suite_mark_notifications_read` (Central de Notificações & Lembretes com agendamento futuro e encaminhamento opcional por Web Push, e-mail e Meu Espaço do Iris)
 
 ---
 
