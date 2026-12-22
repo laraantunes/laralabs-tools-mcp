@@ -22,11 +22,13 @@ Use as ferramentas do servidor MCP `laralabs-tools` para ler e gerenciar dados d
 - **Anexos:** `lizta_get_task` traz `attachments` da tarefa e de cada comentário (nome, tipo, tamanho, URL; arquivos de texto pequenos já vêm com `content`). Para ler um anexo com `readable: true` (texto, Markdown, código, CSV ou imagem PNG/JPEG/GIF/WebP até 4 MB), chame `lizta_get_attachment` com o `uuid`: imagens voltam como imagem. PDF, Word, planilhas e zip não são lidos pelo conector; anexos `type: link` apontam para outro app do Laralabs Tools — use a ferramenta desse app.
 - **Fatura do cartão de crédito:** em listas `bills`, use `lizta_list_bill_cards` para achar o `id` do cartão (e ver a fatura de um mês com `month`). Cadastre cada compra com `lizta_create_task` + `bill_card_id`: à vista, `value` = total e `due_date` = data da compra; a fatura sai do dia de fechamento, ou passe `invoice_month` (YYYY-MM) quando o usuário disser de qual fatura é. Parcelada: `installments` = nº de parcelas e `value` = valor de CADA parcela (divida o total se preciso), com `invoice_month` = fatura da 1ª parcela. Compra parcelada já em andamento: `invoice_month` = fatura da 1ª parcela (no passado); as parcelas anteriores ao mês atual contam como pagas sozinhas (não há campo de parcelas pagas). Assinatura: `monthly: true`. Estorno: `value` negativo (só em listas `bills`), no cartão e na fatura em que aparece, para abater do total. Item já criado: `lizta_update_task` aceita `bill_card_id`, `installments`, `invoice_month` e `monthly` para transformá-lo. Os campos são soltos (não aninhados); o bloco `bill` só aparece na resposta. Para lançar vários itens de uma fatura (ex.: de um print ou PDF), confira antes com `lizta_list_bill_cards` o que já está lá para não duplicar. Conta no cartão nunca é marcada como paga (`lizta_toggle_task` recusa): a fatura é paga no app.
 - **Filtros salvos:** quando o usuário citar um filtro pelo nome (ex.: "Melhorias Laralabs"), use `lizta_list_filters` para achar o UUID e `lizta_list_filter_tasks` para os itens, já com descrição e na ordem do filtro — não reconstrua os critérios consultando lista por lista. Para editar um item, use o `id` com `lizta_update_task`/`lizta_toggle_task` (itens de listas que o usuário não abre são só leitura).
+- **Sprints e resumo de Hoje:** use `lizta_list_sprints` para listar sprints (ativas, planejamento e encerradas, com lista/grupo de origem) e `lizta_today` para ver rapidamente tarefas vencendo hoje/próximos 2 dias e contas dos próximos 7 dias.
 
 ## Notya
 - **Adicionar sem sobrescrever:** para acrescentar informações a uma nota existente, use `notya_update_note` com `append_content` em vez de sobrescrever `content`.
 - **Editar conteúdo completo:** antes de enviar `content` em `notya_update_note`, leia a nota com `notya_get_note` para não perder nada.
 - **Duplicar nota:** `notya_duplicate_note` (só notas próprias) cria "Título (Cópia)" no mesmo caderno, com a página pública desligada. Para usar uma nota como modelo, duplique e depois edite a cópia com `notya_update_note`.
+- **Modelos prontos:** `notya_create_note` aceita `template` (`meeting`, `spec`, `daily`, `checklist`, `blank`) para criar notas já estruturadas.
 
 ## Central
 - **Categorias automáticas:** `central_create_link` e `central_update_link` aceitam arrays de nomes em `categories` e `subcategories` e criam automaticamente os que não existirem.
@@ -37,6 +39,7 @@ Use as ferramentas do servidor MCP `laralabs-tools` para ler e gerenciar dados d
 - **Evite reescrever a tabela inteira:** para acrescentar registros, prefira `boxes_append_rows`; para alterar células específicas, use `boxes_update_cells` (índices `row` e `col` começam em `0`).
 - **Substituição completa:** antes de enviar `rows` em `boxes_update_table`, leia a tabela com `boxes_get_table` para não perder dados (o Boxes salva uma versão no histórico antes de sobrescrever).
 - **Duplicar tabela:** `boxes_duplicate_table` (só tabelas próprias) cria "Cópia de Nome" no mesmo grupo, com todos os dados. Útil para começar um novo período (ex.: gastos do mês) a partir de uma tabela existente.
+- **Modelos prontos:** `boxes_create_table` aceita `template` (`gastos`, `inventario`, `leitura`, `tarefas`).
 
 ## Thoth
 - **Livros:** use `thoth_list_books` (com ou sem `library_id`) para buscar em todas as bibliotecas do usuário; use `thoth_update_book_reading` para atualizar `is_read` ou `progress_percent` (0% a 100%; 100% marca como lido automaticamente).
@@ -54,8 +57,15 @@ Use as ferramentas do servidor MCP `laralabs-tools` para ler e gerenciar dados d
 - **Quadros e elementos:** use `crayon_get_drawing` para ler os elementos existentes (formas, post-its, textos, setas). Por padrão, traços livres (`draw`) vêm resumidos para economizar contexto.
 - **Edições incrementais:** use `crayon_add_elements` para acrescentar novos elementos sem apagar os existentes e `crayon_update_elements` para alterar elementos específicos pelo `id`.
 - **Cartões:** para ligar um quadro a itens da suíte ou a páginas da web, use `{type: "card", app, title, meta, url}` em `crayon_add_elements` (app: `lizta`, `notya`, `boxes`, `desks`, `thoth`, `central`, `crayon` ou `link`). O ícone e a cor vêm do app. Pegue a `url` da ferramenta do app (ex.: a `url` de `lizta_list_lists`), porque só http/https é aceito. Para trocar título, detalhe ou link, use `crayon_update_elements`.
+- **Modelos prontos:** `crayon_create_drawing` aceita `template` (`flow`, `kanban`, `retro`, `mind`, `matrix`, `timeline`, `blank`).
 
 ## Iris (Criptografia Ponta a Ponta preservada)
 - **Apenas metadados:** `iris_unread_summary`, `iris_list_conversations`, `iris_get_group` e `iris_list_contacts` retornam apenas metadados (nunca o texto das mensagens, pois o Iris usa E2EE no cliente). Nunca invente ou assuma conteúdo de mensagens.
 - **Foco e organização:** use `iris_set_dnd` (`1h`, `8h`, `tomorrow`, `off`), `iris_mute_conversation` (`8h`, `1w`, `always`, `off`) e `iris_update_conversation` (`is_pinned`, `is_archived`; o Meu Espaço não pode ser arquivado).
 - **Meu Espaço (write-only):** `iris_send_to_my_space` cifra o texto com a chave pública do próprio usuário e envia apenas para o Meu Espaço (nunca para terceiros). Depois de enviado, não pode ser lido de volta via MCP — para notas que a IA precise reler depois, prefira o **Notya**.
+
+## Suíte / Identity (Busca Global, Hoje, Backlinks e Automações)
+- **Busca global:** use `suite_search` quando o usuário quiser encontrar algo sem especificar o app (busca em paralelo em Central, Lizta, Notya, Boxes, Thoth, Desks e Crayon).
+- **Resumo do dia:** use `suite_today` para um panorama geral de hoje (Lizta, Central, Thoth, Iris, Notya, Boxes, Crayon e Desks) em uma única chamada.
+- **Backlinks (Conexões):** use `suite_list_backlinks` (com `url` ou `app`/`type`/`id`) para ver onde um item é referenciado em outros apps da suíte.
+- **Automações:** use `suite_list_automations`, `suite_create_automation`, `suite_toggle_automation` e `suite_run_automation`. Gatilhos de evento disponíveis: `lizta.task_status_changed`, `lizta.task_completed`, `lizta.item_watched`, `lizta.item_reviewed`, `lizta.sprint_finished`, `thoth.book_finished`, `thoth.showcase_item_added` e `central.link_created` (com filtros múltiplos em `trigger_config`, como `statuses`, `list_uuids`, `sprint_uuids`, `group_uuids`, `ratings`, `stars`, `library_ids`, `showcase_ids`, `category_names`). Para modelos prontos nas ações, passe `template_id` com prefixo `builtin:` (ex.: `builtin:meeting`, `builtin:gastos`, `builtin:retro`).

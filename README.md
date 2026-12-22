@@ -46,9 +46,9 @@ Adicione como servidor MCP remoto (**Streamable HTTP**) apontando para:
 
 ---
 
-## Ferramentas disponíveis (87 tools)
+## Ferramentas disponíveis (96 tools)
 
-### Lizta (19 tools)
+### Lizta (21 tools)
 
 - `lizta_list_groups`, `lizta_create_group`, `lizta_update_group`
 - `lizta_list_lists`, `lizta_create_list`, `lizta_update_list`, `lizta_duplicate_list`
@@ -57,6 +57,7 @@ Adicione como servidor MCP remoto (**Streamable HTTP**) apontando para:
 - `lizta_get_attachment` (lê anexos de tarefas e comentários: texto e imagens)
 - `lizta_list_bill_cards` (cartões de crédito de uma lista de contas e a fatura do mês; compras no cartão à vista, parceladas ou mensais via `lizta_create_task`)
 - `lizta_list_filters`, `lizta_list_filter_tasks` (filtros salvos e os itens que cada um mostra)
+- `lizta_list_sprints`, `lizta_today` (sprints com lista/grupo de origem e resumo do dia/contas a vencer)
 
 ### Notya (8 tools)
 
@@ -98,6 +99,13 @@ Adicione como servidor MCP remoto (**Streamable HTTP**) apontando para:
 
 - `iris_unread_summary`, `iris_list_conversations`, `iris_get_group`, `iris_list_contacts`, `iris_get_status`
 - `iris_set_dnd`, `iris_mute_conversation`, `iris_update_conversation`, `iris_send_to_my_space`
+
+### Suíte / Identity (7 tools)
+
+- `suite_search` (busca global unificada em Central, Lizta, Notya, Boxes, Thoth, Desks e Crayon)
+- `suite_today` (painel consolidado "Hoje" com tarefas/contas, links fixados, leituras, não lidas e recentes)
+- `suite_list_backlinks` (conexões/referências entre apps da suíte)
+- `suite_list_automations`, `suite_create_automation`, `suite_toggle_automation`, `suite_run_automation` (automações agendadas e por evento entre apps)
 
 ---
 

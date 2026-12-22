@@ -1,7 +1,7 @@
 {
   "name": "laralabs-tools",
   "displayName": "Laralabs Tools MCP",
-  "version": "1.6.2",
+  "version": "1.7.0",
   "logo": "assets/logo.png",
   "description": "Gerencie toda a suíte Laralabs Tools — Lizta, Notya, Central, Boxes, Thoth, Desks, Crayon e Iris (respeitando 100% da E2EE) — via MCP remoto com OAuth 2.1.",
   "homepage": "https://home.laralabstools.app.br/mcp/",
@@ -17,6 +17,8 @@
     "Crie um quadro no Crayon com um fluxograma simples de onboarding",
     "Tenho mensagens não lidas no Iris? Ative o Não Perturbe por 1 hora",
     "Duplique minha lista de compras do Lizta para a próxima ida ao mercado",
-    "Mostre os itens do meu filtro Melhorias Laralabs no Lizta"
+    "Mostre os itens do meu filtro Melhorias Laralabs no Lizta",
+    "Faça uma busca global na suíte por um assunto e mostre o resumo de Hoje",
+    "Crie uma automação para gerar uma retrospectiva no Crayon quando minha sprint terminar no Lizta"
   ]
 }
