@@ -46,23 +46,23 @@ Adicione como servidor MCP remoto (**Streamable HTTP**) apontando para:
 
 ---
 
-## Ferramentas disponíveis (99 tools)
+## Ferramentas disponíveis (101 tools)
 
-### Lizta (21 tools)
+### Lizta (22 tools)
 
 - `lizta_list_groups`, `lizta_create_group`, `lizta_update_group`
 - `lizta_list_lists`, `lizta_create_list`, `lizta_update_list`, `lizta_duplicate_list`
 - `lizta_list_tasks`, `lizta_get_task`, `lizta_create_task`, `lizta_update_task`, `lizta_toggle_task`
 - `lizta_add_checklist_item`, `lizta_toggle_checklist_item`, `lizta_add_comment`
-- `lizta_get_attachment` (lê anexos de tarefas e comentários: texto e imagens)
+- `lizta_get_attachment`, `lizta_add_attachment` (lê anexos de tarefas/comentários e envia novos arquivos para uma tarefa via texto ou base64)
 - `lizta_list_bill_cards` (cartões de crédito de uma lista de contas e a fatura do mês; compras no cartão à vista, parceladas ou mensais via `lizta_create_task`)
 - `lizta_list_filters`, `lizta_list_filter_tasks` (filtros salvos e os itens que cada um mostra)
 - `lizta_list_sprints`, `lizta_today` (sprints com lista/grupo de origem e resumo do dia/contas a vencer)
 
-### Notya (8 tools)
+### Notya (9 tools)
 
 - `notya_list_notebooks`, `notya_create_notebook`, `notya_update_notebook`
-- `notya_list_notes`, `notya_get_note`, `notya_create_note`, `notya_update_note`, `notya_duplicate_note`
+- `notya_list_notes`, `notya_get_note`, `notya_create_note`, `notya_update_note`, `notya_duplicate_note`, `notya_add_attachment`
 
 ### Central (9 tools)
 
