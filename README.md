@@ -46,9 +46,9 @@ Adicione como servidor MCP remoto (**Streamable HTTP**) apontando para:
 
 ---
 
-## Ferramentas disponíveis (101 tools)
+## Ferramentas disponíveis
 
-### Lizta (22 tools)
+### Lizta
 
 - `lizta_list_groups`, `lizta_create_group`, `lizta_update_group`
 - `lizta_list_lists`, `lizta_create_list`, `lizta_update_list`, `lizta_duplicate_list`
@@ -59,48 +59,50 @@ Adicione como servidor MCP remoto (**Streamable HTTP**) apontando para:
 - `lizta_list_filters`, `lizta_list_filter_tasks` (filtros salvos e os itens que cada um mostra)
 - `lizta_list_sprints`, `lizta_today` (sprints com lista/grupo de origem e resumo do dia/contas a vencer)
 
-### Notya (9 tools)
+### Notya
 
 - `notya_list_notebooks`, `notya_create_notebook`, `notya_update_notebook`
 - `notya_list_notes`, `notya_get_note`, `notya_create_note`, `notya_update_note`, `notya_duplicate_note`, `notya_add_attachment`
 
-### Central (9 tools)
+### Central
 
 - `central_list_categories`, `central_create_category`, `central_update_category`
 - `central_list_links`, `central_create_link`, `central_update_link`
 - `central_list_pages`, `central_create_page`, `central_update_page`
 
-### Boxes (10 tools)
+### Boxes
 
 - `boxes_list_groups`, `boxes_create_group`, `boxes_update_group`
 - `boxes_list_tables`, `boxes_get_table`, `boxes_create_table`, `boxes_update_table`, `boxes_duplicate_table`
 - `boxes_append_rows`, `boxes_update_cells`
+- `boxes_list_forms`, `boxes_get_form`, `boxes_save_form`, `boxes_list_form_responses` (formulários públicos: cada resposta vira uma linha da tabela)
+- `boxes_list_polls`, `boxes_create_poll`, `boxes_update_poll` (enquetes com a contagem de votos)
 
-### Thoth (14 tools)
+### Thoth
 
 - `thoth_list_libraries`, `thoth_create_library`, `thoth_update_library`
 - `thoth_list_books`, `thoth_add_book`, `thoth_update_book`, `thoth_update_book_reading`
 - `thoth_list_showcases`, `thoth_create_showcase`, `thoth_update_showcase`, `thoth_duplicate_showcase`
 - `thoth_list_showcase_items`, `thoth_add_showcase_item`, `thoth_update_showcase_item`
 
-### Desks (9 tools)
+### Desks
 
 - `desks_list_spaces`, `desks_create_space`, `desks_update_space`
 - `desks_list_pages`, `desks_get_page`, `desks_create_page`, `desks_update_page`
 - `desks_add_block`, `desks_update_block`
 
-### Crayon (9 tools)
+### Crayon
 
 - `crayon_list_groups`, `crayon_create_group`, `crayon_update_group`
 - `crayon_list_drawings`, `crayon_get_drawing`, `crayon_create_drawing`, `crayon_update_drawing`
 - `crayon_add_elements`, `crayon_update_elements`
 
-### Iris (9 tools · E2EE preservada)
+### Iris (E2EE preservada)
 
 - `iris_unread_summary`, `iris_list_conversations`, `iris_get_group`, `iris_list_contacts`, `iris_get_status`
 - `iris_set_dnd`, `iris_mute_conversation`, `iris_update_conversation`, `iris_send_to_my_space`
 
-### Suíte / Identity (10 tools)
+### Suíte / Identity
 
 - `suite_search` (busca global unificada em Central, Lizta, Notya, Boxes, Thoth, Desks e Crayon)
 - `suite_today` (painel consolidado "Hoje" com tarefas/contas, links fixados, leituras, não lidas e recentes)
