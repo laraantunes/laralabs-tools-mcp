@@ -75,7 +75,7 @@ Adicione como servidor MCP remoto (**Streamable HTTP**) apontando para:
 - `boxes_list_groups`, `boxes_create_group`, `boxes_update_group`
 - `boxes_list_tables`, `boxes_get_table`, `boxes_create_table`, `boxes_update_table`, `boxes_duplicate_table`
 - `boxes_append_rows`, `boxes_update_cells`
-- `boxes_list_forms`, `boxes_get_form`, `boxes_save_form`, `boxes_list_form_responses` (formulários públicos: cada resposta vira uma linha da tabela)
+- `boxes_list_forms`, `boxes_get_form`, `boxes_save_form`, `boxes_list_form_responses` (formulários públicos: cada resposta vira uma linha da tabela; perguntas com condição, arquivos, confirmação por e-mail e link para corrigir)
 - `boxes_list_polls`, `boxes_create_poll`, `boxes_update_poll` (enquetes com a contagem de votos)
 
 ### Thoth
