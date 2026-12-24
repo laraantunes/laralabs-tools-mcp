@@ -51,6 +51,7 @@ Use as ferramentas do servidor MCP `laralabs-tools` para ler e gerenciar dados d
 ## Thoth
 - **Livros:** use `thoth_list_books` (com ou sem `library_id`) para buscar em todas as bibliotecas do usuário (`read: "reading"` traz os que estão em leitura); use `thoth_update_book_reading` para atualizar `is_read` ou `progress_percent` (0% a 100%; 100% marca como lido automaticamente).
 - **Coleções (Showcases):** liste primeiro com `thoth_list_showcases` para ver IDs e `available_types`. Use `thoth_add_showcase_item` e `thoth_update_showcase_item` para gerenciar itens (`owned`, `wishlist`, `for_trade`, `sold`).
+- **Decks de Magic:** com `type: "mtg"` e `card_list_kind: "deck"`, `deck_format` define o formato (`commander`, `modern`, `premodern`, `kitchentable`...). No `commander`, a resposta traz `bracket`: `value` é o que vale, `estimated: true` indica que veio dos Game Changers do deck (`game_changers`) e `estimate` é a estimativa. Envie `bracket` (1 a 5) só quando o usuário escolher um; `bracket: null` volta à estimativa, que não verifica combos, turnos extras nem destruição de terrenos em massa.
 - **Duplicar coleção:** `thoth_duplicate_showcase` cria "Nome (cópia)" do usuário, com tipo, campos próprios e todos os itens com fotos (sem compartilhamento nem link público). Útil para montar um deck novo a partir de outro.
 
 ## Desks

@@ -82,7 +82,7 @@ Adicione como servidor MCP remoto (**Streamable HTTP**) apontando para:
 
 - `thoth_list_libraries`, `thoth_create_library`, `thoth_update_library`
 - `thoth_list_books`, `thoth_add_book`, `thoth_update_book`, `thoth_update_book_reading`
-- `thoth_list_showcases`, `thoth_create_showcase`, `thoth_update_showcase`, `thoth_duplicate_showcase`
+- `thoth_list_showcases`, `thoth_create_showcase`, `thoth_update_showcase`, `thoth_duplicate_showcase` (com formato e bracket nos decks de Magic)
 - `thoth_list_showcase_items`, `thoth_add_showcase_item`, `thoth_update_showcase_item`
 
 ### Desks
