@@ -1,7 +1,7 @@
 {
   "name": "laralabs-tools",
   "displayName": "Laralabs Tools MCP",
-  "version": "1.13.0",
+  "version": "1.14.0",
   "logo": "assets/logo.png",
   "description": "Gerencie toda a suíte Laralabs Tools — Lizta, Notya, Central, Boxes, Thoth, Desks, Crayon e Iris (respeitando 100% da E2EE) — via MCP remoto com OAuth 2.1.",
   "homepage": "https://home.laralabstools.app.br/mcp/",

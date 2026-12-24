@@ -91,7 +91,7 @@ Adicione como servidor MCP remoto (**Streamable HTTP**) apontando para:
 - `desks_list_folders`, `desks_create_folder`, `desks_update_folder` (pastas que agrupam os espaços)
 - `desks_add_link` (link na barra lateral de um espaço)
 - `desks_list_pages`, `desks_get_page`, `desks_create_page`, `desks_update_page`
-- `desks_add_block`, `desks_update_block` (texto, links, itens da suíte e widgets: índice de páginas, sumário, destaque, checklist e contagem regressiva)
+- `desks_add_block`, `desks_update_block` (texto, links, itens da suíte e widgets: índice de páginas, sumário, recentes, por tag, citações, destaque, checklist, seções, progresso, contagem regressiva e diagrama)
 
 ### Crayon
 
