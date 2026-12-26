@@ -67,7 +67,7 @@ Adicione como servidor MCP remoto (**Streamable HTTP**) apontando para:
 ### Central
 
 - `central_list_categories`, `central_create_category`, `central_update_category`
-- `central_list_links`, `central_create_link`, `central_update_link`
+- `central_list_links`, `central_create_link`, `central_update_link` (também lê os links das categorias compartilhadas com você)
 - `central_list_pages`, `central_create_page`, `central_update_page`
 
 ### Boxes

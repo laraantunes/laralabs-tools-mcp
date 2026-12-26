@@ -33,6 +33,7 @@ Use as ferramentas do servidor MCP `laralabs-tools` para ler e gerenciar dados d
 
 ## Central
 - **Categorias automáticas:** `central_create_link` e `central_update_link` aceitam arrays de nomes em `categories` e `subcategories` e criam automaticamente os que não existirem.
+- **Compartilhadas comigo:** `central_list_categories` traz em `shared_categories` as categorias que outras pessoas compartilharam com o usuário, com o `owner`. Para ver os links de uma delas, chame `central_list_links` com `shared_category_id` (aceita também `search`, `subcategory` e `limit`). São só leitura: não dá para editar nem adicionar links nelas; para guardar um desses links, crie uma cópia com `central_create_link` em uma categoria do próprio usuário.
 - **Links fixados:** use `pinned: true/false` para fixar ou desfixar um link.
 - **Páginas públicas:** use `central_create_page` / `central_update_page` com `is_public: true/false` para publicar ou ocultar páginas de links.
 
