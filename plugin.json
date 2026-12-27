@@ -1,7 +1,7 @@
 {
   "name": "laralabs-tools",
   "displayName": "Laralabs Tools MCP",
-  "version": "1.17.0",
+  "version": "1.18.0",
   "logo": "assets/logo.png",
   "description": "Gerencie toda a suíte Laralabs Tools — Lizta, Notya, Central, Boxes, Thoth, Desks, Crayon e Iris (respeitando 100% da E2EE) — via MCP remoto com OAuth 2.1.",
   "homepage": "https://home.laralabstools.app.br/mcp/",
@@ -9,6 +9,9 @@
   "suggestedPrompts": [
     "Liste minhas listas ativas no Lizta e mostre o que está pendente hoje",
     "Adicione os itens que preciso comprar na minha lista de compras do Lizta",
+    "Lance estes gastos nas minhas Finanças do Lizta e mostre como ficou o orçamento do mês",
+    "Separe uma hora na minha Agenda para terminar o relatório",
+    "Quantas horas registrei neste mês no Lizta e quanto devo cobrar?",
     "Procure minhas notas no Notya sobre um projeto e adicione um resumo ao final",
     "Salve este link no meu Central na categoria Referências",
     "Adicione uma nova linha na minha tabela de gastos no Boxes",

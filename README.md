@@ -58,6 +58,11 @@ Adicione como servidor MCP remoto (**Streamable HTTP**) apontando para:
 - `lizta_list_bill_cards` (cartões de crédito de uma lista de contas e a fatura do mês; compras no cartão à vista, parceladas ou mensais via `lizta_create_task`)
 - `lizta_list_filters`, `lizta_list_filter_tasks` (filtros salvos e os itens que cada um mostra)
 - `lizta_list_sprints`, `lizta_today` (sprints com lista/grupo de origem e resumo do dia/contas a vencer)
+- **Finanças:** `lizta_list_finances`, `lizta_get_finance_report` (mês em JSON, CSV ou HTML), `lizta_create_finance`, `lizta_update_finance`, `lizta_add_finance_entries`, `lizta_update_finance_entry`, `lizta_save_finance_account`, `lizta_save_finance_category`, `lizta_save_finance_goal`
+- **Painéis:** `lizta_list_panels`, `lizta_get_panel_report` (JSON ou HTML), `lizta_create_panel`, `lizta_update_panel`
+- **Agenda:** `lizta_get_agenda` (JSON ou `.ics`), `lizta_create_time_block`, `lizta_update_time_block`, `lizta_list_booking_pages`, `lizta_save_booking_page`
+- **Tempo:** `lizta_get_time_report` (JSON, CSV ou HTML), `lizta_add_time_entry`, `lizta_update_time_entry`, `lizta_set_hourly_rate`, `lizta_get_time_clock`, `lizta_control_time_clock`
+- **Diário:** `lizta_get_journal`, `lizta_save_journal_day`
 
 ### Notya
 
@@ -117,4 +122,5 @@ Adicione como servidor MCP remoto (**Streamable HTTP**) apontando para:
 ## Segurança e revogação
 
 - Nenhuma ferramenta executa exclusão permanente — itens removidos são apenas arquivados (`is_archived: true`).
+- Nenhuma ferramenta paga contas ou faturas. As notas do Diário só são lidas quando você pede, e uma página de agendamento criada pelo assistente começa fechada.
 - Você pode visualizar e revogar qualquer aplicativo conectado a qualquer momento em `https://identity.laralabs.dev/security`.
