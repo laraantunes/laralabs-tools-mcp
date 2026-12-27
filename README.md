@@ -63,11 +63,13 @@ Adicione como servidor MCP remoto (**Streamable HTTP**) apontando para:
 - **Agenda:** `lizta_get_agenda` (JSON ou `.ics`), `lizta_create_time_block`, `lizta_update_time_block`, `lizta_list_booking_pages`, `lizta_save_booking_page`
 - **Tempo:** `lizta_get_time_report` (JSON, CSV ou HTML), `lizta_add_time_entry`, `lizta_update_time_entry`, `lizta_set_hourly_rate`, `lizta_get_time_clock`, `lizta_control_time_clock`
 - **Diário:** `lizta_get_journal`, `lizta_save_journal_day`
+- **Cardápio:** `lizta_get_meals`, `lizta_add_meal`, `lizta_update_meal` (refeições da semana, com as receitas do Notya), `lizta_get_meal_ingredients`, `lizta_send_meal_ingredients` (ingredientes somados e enviados para uma lista de compras)
 
 ### Notya
 
 - `notya_list_notebooks`, `notya_create_notebook`, `notya_update_notebook`
 - `notya_list_notes`, `notya_get_note`, `notya_create_note`, `notya_update_note`, `notya_duplicate_note`, `notya_add_attachment`
+- `notya_import_recipe` (lê uma receita de um link, vídeo do YouTube ou texto; as notas podem ser do tipo Texto ou Receita)
 
 ### Central
 
@@ -96,7 +98,7 @@ Adicione como servidor MCP remoto (**Streamable HTTP**) apontando para:
 - `desks_list_folders`, `desks_create_folder`, `desks_update_folder` (pastas que agrupam os espaços)
 - `desks_add_link` (link na barra lateral de um espaço)
 - `desks_list_pages`, `desks_get_page`, `desks_create_page`, `desks_update_page`
-- `desks_add_block`, `desks_update_block` (texto, links, itens da suíte e widgets: índice de páginas, sumário, recentes, por tag, citações, destaque, checklist, seções, progresso, contagem regressiva, diagrama, tarefas e eventos do Lizta, número do Boxes e livros em leitura no Thoth)
+- `desks_add_block`, `desks_update_block` (texto, links, itens da suíte e widgets: índice de páginas, sumário, recentes, por tag, citações, destaque, checklist, seções, progresso, contagem regressiva, diagrama, tarefas, eventos, Diário e Cardápio do Lizta, número do Boxes e livros em leitura no Thoth)
 
 ### Crayon
 
