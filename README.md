@@ -69,7 +69,8 @@ Adicione como servidor MCP remoto (**Streamable HTTP**) apontando para:
 
 - `notya_list_notebooks`, `notya_create_notebook`, `notya_update_notebook`
 - `notya_list_notes`, `notya_get_note`, `notya_create_note`, `notya_update_note`, `notya_duplicate_note`, `notya_add_attachment`
-- `notya_import_recipe` (lê uma receita de um link, vídeo do YouTube ou texto; as notas podem ser do tipo Texto ou Receita)
+- `notya_import_recipe` (lê uma receita de um link, vídeo do YouTube ou texto)
+- As notas podem ser do tipo Texto, Receita, Reunião, Leitura (com o livro do Thoth) ou Estudo (com cartões de pergunta e resposta)
 
 ### Central
 
