@@ -12,7 +12,7 @@ Use as ferramentas do servidor MCP `laralabs-tools` para ler e gerenciar dados d
 - **Zero exclusões permanentes:** nenhuma ferramenta apaga dados definitivamente. Use arquivamento (`is_archived: true`) ou mudança de status (ex.: `is_public: false`, `status: sold`) quando aplicável.
 
 ## Lizta
-- **Respeite os tipos de lista:** ao criar listas com `lizta_create_list`, escolha o `type` adequado (`default`, `checklist`, `routine`, `shopping`, `bills`, `watch`, `reviews`, `events`, `wishlist`).
+- **Respeite os tipos de lista:** ao criar listas com `lizta_create_list`, escolha o `type` adequado (`default`, `checklist`, `routine`, `prescription` (receita médica: os medicamentos entram pelo app), `shopping`, `bills`, `watch`, `reviews`, `events`, `wishlist`).
 - **Campos específicos por tipo:**
   - Compras (`shopping`): `quantity` é um inteiro ≥ 1 (padrão `1` se omitido); para medidas como "500 g" ou "2 L", use `measure` no lugar; use `value` quando informado.
   - Assistir (`watch`) e Avaliações (`reviews`): use `link_url` e `stars` (1 a 5).
