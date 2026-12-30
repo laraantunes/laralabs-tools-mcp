@@ -116,7 +116,7 @@ Adicione como servidor MCP remoto (**Streamable HTTP**) apontando para:
 - `crayon_list_folders`, `crayon_create_folder`, `crayon_update_folder` (pastas que agrupam os grupos)
 - `crayon_list_drawings`, `crayon_get_drawing`, `crayon_create_drawing`, `crayon_update_drawing`
 - `crayon_add_elements`, `crayon_update_elements`
-- Os desenhos podem ser do tipo Quadro Infinito, Protótipo (telas ligadas entre si, para testar clicando), Moodboard (fotos em mosaico e paletas de cores) ou Apresentação (slides com notas)
+- Os desenhos podem ser do tipo Quadro Infinito, Protótipo (telas ligadas entre si, para testar clicando), Moodboard (fotos em mosaico e paletas de cores), Apresentação (slides com notas) ou Mapa de RPG (em quadrados, com peças e névoa)
 
 ### Iris (E2EE preservada)
 
