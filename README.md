@@ -73,7 +73,9 @@ Adicione como servidor MCP remoto (**Streamable HTTP**) apontando para:
 - `notya_list_folders`, `notya_create_folder`, `notya_update_folder` (pastas que agrupam os cadernos)
 - `notya_list_notes`, `notya_get_note`, `notya_create_note`, `notya_update_note`, `notya_duplicate_note`, `notya_add_attachment`
 - `notya_import_recipe` (lê uma receita de um link, vídeo do YouTube ou texto)
-- As notas podem ser do tipo Texto, Receita, Reunião, Leitura (com o livro do Thoth), Estudo (com cartões de pergunta e resposta) ou Viagem (com roteiro por dia e reservas)
+- As notas podem ser do tipo Texto, Receita, Reunião, Leitura (com o livro do Thoth), Estudo (com cartões de pergunta e resposta) ou Viagem (com roteiro por dia e reservas), ou ainda Ficha e Sessão de RPG
+- `notya_get_rpg_table`, `notya_open_rpg_table`, `notya_close_rpg_table`, `notya_roll_rpg_dice`, `notya_rpg_initiative` (mesa da sessão de RPG: rolagens e iniciativa; o que é só para mestres nunca chega aos jogadores)
+- `notya_add_rpg_log` (acrescenta linhas ao registro da sessão)
 
 ### Central
 
@@ -120,6 +122,7 @@ Adicione como servidor MCP remoto (**Streamable HTTP**) apontando para:
 ### Suíte / Identity
 
 - `suite_search` (busca global unificada em Central, Lizta, Notya, Boxes, Thoth, Desks e Crayon)
+- `suite_search_guides`, `suite_get_guide` (procura e lê os guias de uso da central de ajuda)
 - `suite_today` (painel consolidado "Hoje" com tarefas/contas, links fixados, leituras, não lidas e recentes)
 - `suite_list_backlinks` (conexões/referências entre apps da suíte)
 - `suite_list_automations`, `suite_create_automation`, `suite_toggle_automation`, `suite_run_automation` (automações agendadas e por evento entre apps)
@@ -129,6 +132,6 @@ Adicione como servidor MCP remoto (**Streamable HTTP**) apontando para:
 
 ## Segurança e revogação
 
-- Nenhuma ferramenta executa exclusão permanente — itens removidos são apenas arquivados (`is_archived: true`).
+- Nenhuma ferramenta executa exclusão permanente — itens removidos são apenas arquivados (`is_archived: true`). A exceção é fechar a mesa de uma sessão de RPG, que apaga as rolagens e a iniciativa, como no app.
 - Nenhuma ferramenta paga contas ou faturas. As notas do Diário só são lidas quando você pede, e uma página de agendamento criada pelo assistente começa fechada.
 - Você pode visualizar e revogar qualquer aplicativo conectado a qualquer momento em `https://identity.laralabs.dev/security`.
