@@ -51,6 +51,7 @@ Adicione como servidor MCP remoto (**Streamable HTTP**) apontando para:
 ### Lizta
 
 - `lizta_list_groups`, `lizta_create_group`, `lizta_update_group`
+- `lizta_list_folders`, `lizta_create_folder`, `lizta_update_folder` (pastas que agrupam os grupos)
 - `lizta_list_lists`, `lizta_create_list`, `lizta_update_list`, `lizta_duplicate_list`
 - `lizta_list_tasks`, `lizta_get_task`, `lizta_create_task`, `lizta_update_task`, `lizta_toggle_task`
 - `lizta_add_checklist_item`, `lizta_toggle_checklist_item`, `lizta_add_comment`
@@ -68,7 +69,8 @@ Adicione como servidor MCP remoto (**Streamable HTTP**) apontando para:
 
 ### Notya
 
-- `notya_list_notebooks`, `notya_create_notebook`, `notya_update_notebook`
+- `notya_list_notebooks`, `notya_create_notebook`, `notya_update_notebook` (também arquiva e restaura)
+- `notya_list_folders`, `notya_create_folder`, `notya_update_folder` (pastas que agrupam os cadernos)
 - `notya_list_notes`, `notya_get_note`, `notya_create_note`, `notya_update_note`, `notya_duplicate_note`, `notya_add_attachment`
 - `notya_import_recipe` (lê uma receita de um link, vídeo do YouTube ou texto)
 - As notas podem ser do tipo Texto, Receita, Reunião, Leitura (com o livro do Thoth), Estudo (com cartões de pergunta e resposta) ou Viagem (com roteiro por dia e reservas)
@@ -82,6 +84,7 @@ Adicione como servidor MCP remoto (**Streamable HTTP**) apontando para:
 ### Boxes
 
 - `boxes_list_groups`, `boxes_create_group`, `boxes_update_group`
+- `boxes_list_folders`, `boxes_create_folder`, `boxes_update_folder` (pastas que agrupam os grupos)
 - `boxes_list_tables`, `boxes_get_table`, `boxes_create_table`, `boxes_update_table`, `boxes_duplicate_table`
 - `boxes_append_rows`, `boxes_update_cells`
 - `boxes_list_forms`, `boxes_get_form`, `boxes_save_form`, `boxes_list_form_responses` (formulários públicos: cada resposta vira uma linha da tabela; perguntas com condição, arquivos, confirmação por e-mail e link para corrigir)
@@ -105,6 +108,7 @@ Adicione como servidor MCP remoto (**Streamable HTTP**) apontando para:
 ### Crayon
 
 - `crayon_list_groups`, `crayon_create_group`, `crayon_update_group`
+- `crayon_list_folders`, `crayon_create_folder`, `crayon_update_folder` (pastas que agrupam os grupos)
 - `crayon_list_drawings`, `crayon_get_drawing`, `crayon_create_drawing`, `crayon_update_drawing`
 - `crayon_add_elements`, `crayon_update_elements`
 

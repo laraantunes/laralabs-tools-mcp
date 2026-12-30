@@ -10,6 +10,7 @@ Use as ferramentas do servidor MCP `laralabs-tools` para ler e gerenciar dados d
 ## Boas práticas gerais
 - **Sempre descubra IDs/UUIDs antes de criar ou editar:** liste os recursos (`*_list_*`) primeiro quando o usuário mencionar um item pelo nome.
 - **Zero exclusões permanentes:** nenhuma ferramenta apaga dados definitivamente. Use arquivamento (`is_archived: true`) ou mudança de status (ex.: `is_public: false`, `status: sold`) quando aplicável.
+- **Pastas da barra lateral:** no Lizta, Boxes e Crayon as pastas guardam grupos; no Notya, cadernos; no Desks, espaços (veja a seção do Desks). Podem ficar umas dentro das outras. Veja as existentes com `*_list_folders`, crie com `*_create_folder` (`parent_id` para ficar dentro de outra) e coloque o grupo ou caderno com `folder_id` em `*_update_group` ou `notya_update_notebook` (`null` tira da pasta), ou já ao criar. `before_folder_id` e `before_group_uuid` (`before_group_id` no Boxes, `before_notebook_id` no Notya) definem a posição entre itens do mesmo nível. Pastas não guardam listas, notas, tabelas ou quadros soltos, e só o usuário as vê. Excluir uma pasta só é possível no app.
 
 ## Lizta
 - **Respeite os tipos de lista:** ao criar listas com `lizta_create_list`, escolha o `type` adequado (`default`, `checklist`, `routine`, `prescription` (receita médica: os medicamentos entram pelo app), `shopping`, `bills`, `watch`, `reviews`, `events`, `wishlist`).
@@ -40,6 +41,7 @@ Use as ferramentas do servidor MCP `laralabs-tools` para ler e gerenciar dados d
 - **Editar conteúdo completo:** antes de enviar `content` em `notya_update_note`, leia a nota com `notya_get_note` para não perder nada.
 - **Duplicar nota:** `notya_duplicate_note` (só notas próprias) cria "Título (Cópia)" no mesmo caderno, com a página pública desligada. Para usar uma nota como modelo, duplique e depois edite a cópia com `notya_update_note`.
 - **Modelos prontos:** `notya_create_note` aceita `template` (`meeting`, `spec`, `daily`, `checklist`, `blank`) para criar notas já estruturadas.
+- **Arquivar caderno:** `notya_update_notebook` com `is_archived: true` tira o caderno e as notas dele da barra lateral, das buscas e das listas, sem apagar (`false` restaura; veja os arquivados com `include_archived: true` em `notya_list_notebooks`). Links públicos continuam funcionando, mas jogadores de uma campanha deixam de ver o caderno: avise antes.
 - **Tipos de nota:** `text`, `recipe`, `meeting`, `reading`, `study`, `trip`, `rpg_sheet` e `rpg_session`. Em todos menos `text`, envie o campo de mesmo nome no lugar de `content`. Em `notya_update_note`, só os campos enviados mudam, mas toda lista enviada (`ingredients`, `steps`, `quotes`, `cards`, `items`, `bookings`, `equipment`, `inventory`, `who`, `log` e as da reunião) substitui a atual: leia antes com `notya_get_note` e envie a lista inteira.
 - **Reuniões:** `meeting` traz data, participantes, pauta, decisões, próximos passos e anotações. O passo com `task` já é tarefa no Lizta: conclua com `lizta_toggle_task`.
 - **Leituras:** `reading` traz `book_id` (de `thoth_list_books`), `author`, `quotes`, `impressions` e `notes`. O progresso do livro fica no Thoth.
