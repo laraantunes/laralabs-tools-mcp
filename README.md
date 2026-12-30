@@ -88,7 +88,10 @@ Adicione como servidor MCP remoto (**Streamable HTTP**) apontando para:
 - `boxes_list_groups`, `boxes_create_group`, `boxes_update_group`
 - `boxes_list_folders`, `boxes_create_folder`, `boxes_update_folder` (pastas que agrupam os grupos)
 - `boxes_list_tables`, `boxes_get_table`, `boxes_create_table`, `boxes_update_table`, `boxes_duplicate_table`
-- `boxes_append_rows`, `boxes_update_cells`
+- `boxes_append_rows`, `boxes_update_cells` (os valores entram no formato do tipo da coluna, e um texto com `=` é uma fórmula)
+- `boxes_stock_move`, `boxes_stock_to_shopping` (Estoque: entradas e saídas, e o que falta vai para uma lista de compras do Lizta)
+- `boxes_add_expense`, `boxes_add_expense_payment` (Divisão de despesas: gastos, saldos e acerto)
+- `boxes_list_table_sources`, `boxes_create_connected_table`, `boxes_refresh_table` (tabelas com linhas que vêm do Lizta ou do Thoth)
 - `boxes_list_forms`, `boxes_get_form`, `boxes_save_form`, `boxes_list_form_responses` (formulários públicos: cada resposta vira uma linha da tabela; perguntas com condição, arquivos, confirmação por e-mail e link para corrigir)
 - `boxes_list_polls`, `boxes_create_poll`, `boxes_update_poll` (enquetes com a contagem de votos)
 
