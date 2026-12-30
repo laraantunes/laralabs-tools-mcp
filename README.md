@@ -96,7 +96,7 @@ Adicione como servidor MCP remoto (**Streamable HTTP**) apontando para:
 - `boxes_setup_table_type` (unidade e meta das Medições; opções, critérios e notas do Comparativo; participantes, pontos e jogos do Campeonato)
 - `boxes_list_table_sources`, `boxes_create_connected_table`, `boxes_refresh_table` (tabelas com linhas que vêm do Lizta ou do Thoth)
 - `boxes_list_forms`, `boxes_get_form`, `boxes_save_form`, `boxes_list_form_responses` (formulários públicos: cada resposta vira uma linha da tabela; perguntas com condição, arquivos, confirmação por e-mail e link para corrigir)
-- `boxes_list_polls`, `boxes_create_poll`, `boxes_update_poll` (enquetes com a contagem de votos)
+- `boxes_list_polls`, `boxes_create_poll`, `boxes_update_poll` (enquetes com a contagem de votos e uma opção aberta, como “Outros”)
 
 ### Thoth
 
