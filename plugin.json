@@ -1,7 +1,7 @@
 {
   "name": "laralabs-tools",
   "displayName": "Laralabs Tools MCP",
-  "version": "1.31.0",
+  "version": "1.32.0",
   "logo": "assets/logo.png",
   "description": "Gerencie toda a suíte Laralabs Tools — Lizta, Notya, Central, Boxes, Thoth, Desks, Crayon e Iris (respeitando 100% da E2EE) — via MCP remoto com OAuth 2.1.",
   "homepage": "https://home.laralabstools.app.br/mcp/",
@@ -33,6 +33,7 @@
     "Monte no Crayon um protótipo de app com as telas de entrada, início e perfil ligadas entre si",
     "Crie no Crayon um moodboard para a reforma da sala, com espaços para foto e uma paleta de cores",
     "Monte no Crayon o mapa de uma masmorra com quatro salas e névoa, para a sessão de sábado",
+    "Desenhe no Crayon a planta de um quarto de 3 por 4 metros, com cama queen, guarda-roupa e escrivaninha",
     "Monte no Crayon uma apresentação de cinco slides sobre este projeto, com notas para eu ler",
     "Tenho mensagens não lidas no Iris? Ative o Não Perturbe por 1 hora",
     "Duplique minha lista de compras do Lizta para a próxima ida ao mercado",
