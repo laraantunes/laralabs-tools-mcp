@@ -56,7 +56,7 @@ Adicione como servidor MCP remoto (**Streamable HTTP**) apontando para:
 - `lizta_list_tasks`, `lizta_get_task`, `lizta_create_task`, `lizta_update_task`, `lizta_toggle_task` (com as informações adicionais do item: tamanho, cor, voltagem etc. em compras e desejos)
 - `lizta_add_checklist_item`, `lizta_toggle_checklist_item`, `lizta_add_comment`
 - `lizta_add_relation`, `lizta_remove_relation` (relacionamentos entre itens: depende de, bloqueia, relacionada a e duplicada de)
-- `lizta_get_attachment`, `lizta_add_attachment` (lê anexos de tarefas/comentários e envia novos arquivos para uma tarefa via texto ou base64)
+- `lizta_get_attachment`, `lizta_add_attachment` (lê anexos de tarefas/comentários e envia novos arquivos para uma tarefa via texto ou base64, ou anexa um arquivo do Desks Drive)
 - `lizta_list_bill_cards` (cartões de crédito de uma lista de contas e a fatura do mês; compras no cartão à vista, parceladas ou mensais via `lizta_create_task`)
 - `lizta_list_filters`, `lizta_list_filter_tasks` (filtros salvos e os itens que cada um mostra)
 - `lizta_list_sprints`, `lizta_today` (sprints com lista/grupo de origem e resumo do dia/contas a vencer)
@@ -72,7 +72,7 @@ Adicione como servidor MCP remoto (**Streamable HTTP**) apontando para:
 - `notya_list_notebooks`, `notya_get_notebook` (com os anexos), `notya_create_notebook`, `notya_update_notebook` (também arquiva e restaura)
 - `notya_list_folders`, `notya_create_folder`, `notya_update_folder` (pastas que agrupam os cadernos)
 - `notya_list_notes`, `notya_get_note`, `notya_create_note`, `notya_update_note`, `notya_duplicate_note`
-- `notya_add_attachment` (anexa a uma nota ou a um caderno um arquivo, um link ou um conteúdo de outro app, como um mapa do Crayon)
+- `notya_add_attachment` (anexa a uma nota ou a um caderno um arquivo, um link, um arquivo do Desks Drive ou um conteúdo de outro app, como um mapa do Crayon)
 - `notya_import_document` (cria uma nota a partir de um arquivo do Word, Markdown ou texto) e `notya_export_note` (links para baixar em Word ou Markdown e para imprimir)
 - `notya_import_recipe` (lê uma receita de um link, vídeo do YouTube ou texto)
 - As notas podem ser do tipo Texto, Receita, Reunião, Leitura (com o livro do Thoth), Estudo (com cartões de pergunta e resposta) ou Viagem (com roteiro por dia e reservas), ou ainda Ficha e Sessão de RPG
@@ -111,6 +111,7 @@ Adicione como servidor MCP remoto (**Streamable HTTP**) apontando para:
 
 - `desks_list_spaces`, `desks_create_space`, `desks_update_space`
 - `desks_list_folders`, `desks_create_folder`, `desks_update_folder` (pastas que agrupam os espaços)
+- `desks_list_drive_files` (acha arquivos do Desks Drive para anexar no Notya e no Lizta; não lê o conteúdo)
 - `desks_add_link` (link na barra lateral de um espaço)
 - `desks_list_pages`, `desks_get_page`, `desks_create_page`, `desks_update_page`
 - `desks_add_block`, `desks_update_block` (texto, links, itens da suíte e widgets: índice de páginas, sumário, recentes, por tag, citações, destaque, checklist, seções, progresso, contagem regressiva, diagrama, tarefas, eventos, Diário e Cardápio do Lizta, número do Boxes e livros em leitura no Thoth)
