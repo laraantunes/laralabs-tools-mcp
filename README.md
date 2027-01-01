@@ -122,6 +122,7 @@ Adicione como servidor MCP remoto (**Streamable HTTP**) apontando para:
 - `crayon_list_drawings`, `crayon_get_drawing`, `crayon_create_drawing`, `crayon_update_drawing`
 - `crayon_add_elements`, `crayon_update_elements` (`mermaid` converte um diagrama em formas; `library` coloca itens da biblioteca)
 - `crayon_list_library`
+- `crayon_list_furniture_models`, `crayon_create_furniture_model` (modelos de móveis da pessoa para as plantas de ambientes)
 - Os desenhos podem ser do tipo Quadro Infinito, Protótipo (telas ligadas entre si, para testar clicando), Moodboard (fotos em mosaico e paletas de cores), Apresentação (slides com notas), Mapa de RPG (em quadrados, com peças e névoa) ou Planta de ambientes (cômodos e móveis em medidas reais, com móveis sob medida, compras e visão em 3D)
 
 ### Iris (E2EE preservada)
