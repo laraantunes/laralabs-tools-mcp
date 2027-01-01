@@ -69,9 +69,10 @@ Adicione como servidor MCP remoto (**Streamable HTTP**) apontando para:
 
 ### Notya
 
-- `notya_list_notebooks`, `notya_create_notebook`, `notya_update_notebook` (também arquiva e restaura)
+- `notya_list_notebooks`, `notya_get_notebook` (com os anexos), `notya_create_notebook`, `notya_update_notebook` (também arquiva e restaura)
 - `notya_list_folders`, `notya_create_folder`, `notya_update_folder` (pastas que agrupam os cadernos)
-- `notya_list_notes`, `notya_get_note`, `notya_create_note`, `notya_update_note`, `notya_duplicate_note`, `notya_add_attachment`
+- `notya_list_notes`, `notya_get_note`, `notya_create_note`, `notya_update_note`, `notya_duplicate_note`
+- `notya_add_attachment` (anexa a uma nota ou a um caderno um arquivo, um link ou um conteúdo de outro app, como um mapa do Crayon)
 - `notya_import_document` (cria uma nota a partir de um arquivo do Word, Markdown ou texto) e `notya_export_note` (links para baixar em Word ou Markdown e para imprimir)
 - `notya_import_recipe` (lê uma receita de um link, vídeo do YouTube ou texto)
 - As notas podem ser do tipo Texto, Receita, Reunião, Leitura (com o livro do Thoth), Estudo (com cartões de pergunta e resposta) ou Viagem (com roteiro por dia e reservas), ou ainda Ficha e Sessão de RPG
