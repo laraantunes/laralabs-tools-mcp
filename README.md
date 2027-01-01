@@ -53,7 +53,7 @@ Adicione como servidor MCP remoto (**Streamable HTTP**) apontando para:
 - `lizta_list_groups`, `lizta_create_group`, `lizta_update_group`
 - `lizta_list_folders`, `lizta_create_folder`, `lizta_update_folder` (pastas que agrupam os grupos)
 - `lizta_list_lists`, `lizta_create_list`, `lizta_update_list`, `lizta_duplicate_list`
-- `lizta_list_tasks`, `lizta_get_task`, `lizta_create_task`, `lizta_update_task`, `lizta_toggle_task`
+- `lizta_list_tasks`, `lizta_get_task`, `lizta_create_task`, `lizta_update_task`, `lizta_toggle_task` (com as informações adicionais do item: tamanho, cor, voltagem etc. em compras e desejos)
 - `lizta_add_checklist_item`, `lizta_toggle_checklist_item`, `lizta_add_comment`
 - `lizta_add_relation`, `lizta_remove_relation` (relacionamentos entre itens: depende de, bloqueia, relacionada a e duplicada de)
 - `lizta_get_attachment`, `lizta_add_attachment` (lê anexos de tarefas/comentários e envia novos arquivos para uma tarefa via texto ou base64)
